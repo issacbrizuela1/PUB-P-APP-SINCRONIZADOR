@@ -1,0 +1,72 @@
+name: Report a problem / Reportar un problema
+description: Something in Sincronizador does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are **public**. Never paste API keys, the contents of `%APPDATA%\P-ALL-Sync\token`, personal data or private notes: replace them with `***` or sample data.
+        Security vulnerabilities go to **Security › Report a vulnerability** (private), not here.
+        Los issues son **públicos**: nunca pegues claves de API, el token, datos personales ni notas privadas.
+  - type: input
+    id: version
+    attributes:
+      label: App version / Versión de la app
+      description: The release you downloaded. / El release que descargaste.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: extension
+    attributes:
+      label: Extension version / Versión de la extensión
+      description: VS Code › Extensions. Leave empty if it is not installed. / Déjalo vacío si no la tienes.
+      placeholder: 0.1.0
+  - type: dropdown
+    id: editor
+    attributes:
+      label: Editor
+      options:
+        - VS Code Insiders
+        - VS Code
+        - None / Ninguno
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Versión de Windows
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Pasos para reproducirlo
+      placeholder: |
+        1. Register a project › edit docs/api.md in VS Code › …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected / Lo que esperabas
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened / Lo que pasó
+      description: Messages from the pet, screenshots or the relevant lines of `%APPDATA%\P-ALL-Sync\logs\psync.log` help a lot.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before sending / Antes de enviar
+      options:
+        - label: I searched the open and closed issues. / Busqué en los issues abiertos y cerrados.
+          required: true
+        - label: I did not include API keys, the token or private notes. / No incluí claves de API, el token ni notas privadas.
+          required: true
