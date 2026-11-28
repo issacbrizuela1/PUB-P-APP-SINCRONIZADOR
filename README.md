@@ -29,7 +29,7 @@ The first release is coming soon. Each release in [Releases](https://github.com/
 
 | Piece | File |
 |---|---|
-| Desktop app, Windows 10/11 (x64) | `.zip` (unzip and run) |
+| Desktop app, Windows 10/11 (x64) | `.zip`: unzip and double-click `Instalar.cmd` (installs it and adds it to the Start menu, ready to pin to the taskbar) |
 | VS Code extension | `sincronizador-documentacion-<version>.vsix` (also on the VS Code Marketplace, coming soon) |
 | Checksums | `SHA256SUMS.txt` |
 
@@ -94,7 +94,7 @@ El primer release llegará pronto. Cada release en [Releases](https://github.com
 
 | Parte | Archivo |
 |---|---|
-| App de escritorio, Windows 10/11 (x64) | `.zip` (descomprimir y ejecutar) |
+| App de escritorio, Windows 10/11 (x64) | `.zip`: descomprime y haz doble clic en `Instalar.cmd` (la instala y la añade al menú Inicio, lista para anclar a la barra de tareas) |
 | Extensión de VS Code | `sincronizador-documentacion-<versión>.vsix` (también en el Marketplace de VS Code, próximamente) |
 | Hashes | `SHA256SUMS.txt` |
 

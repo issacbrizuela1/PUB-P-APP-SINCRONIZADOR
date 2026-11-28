@@ -95,7 +95,7 @@ export const copy = {
     dlTitle: 'Two pieces, one release',
     dlSub: 'The desktop app does the work; the VS Code extension tells it which project you are editing.',
     dls: [
-      ['Desktop app', '.zip for Windows 10/11 (x64). Unzip and run; it can start with Windows.'],
+      ['Desktop app', '.zip for Windows 10/11 (x64). Unzip and double-click Instalar.cmd: it installs the app and adds it to the Start menu, ready to pin to the taskbar. It can start with Windows.'],
       ['VS Code extension', '.vsix in the same release, or from the VS Code Marketplace (coming soon).'],
     ],
     requirements: 'Requirements: Windows 10/11, Obsidian and VS Code Insiders (stable VS Code is being tested). Optional: LM Studio or llama.cpp.',
@@ -202,7 +202,7 @@ export const copy = {
     dlTitle: 'Dos partes, un release',
     dlSub: 'La app de escritorio hace el trabajo; la extensión de VS Code le dice en qué proyecto estás.',
     dls: [
-      ['App de escritorio', '.zip para Windows 10/11 (x64). Descomprime y ejecuta; puede arrancar con Windows.'],
+      ['App de escritorio', '.zip para Windows 10/11 (x64). Descomprime y haz doble clic en Instalar.cmd: instala la app y la añade al menú Inicio, lista para anclar a la barra de tareas. Puede arrancar con Windows.'],
       ['Extensión de VS Code', '.vsix en el mismo release, o desde el Marketplace de VS Code (próximamente).'],
     ],
     requirements: 'Requisitos: Windows 10/11, Obsidian y VS Code Insiders (VS Code estable en pruebas). Opcional: LM Studio o llama.cpp.',
