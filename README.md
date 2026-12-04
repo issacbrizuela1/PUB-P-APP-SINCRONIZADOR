@@ -25,7 +25,7 @@ Website: https://issacbrizuela1.github.io/PUB-P-APP-SINCRONIZADOR/
 
 ## Download
 
-The first release is coming soon. Each release in [Releases](https://github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR/releases) ships both pieces:
+Download the [latest release](https://github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR/releases/latest). Each release in [Releases](https://github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR/releases) ships both pieces:
 
 | Piece | File |
 |---|---|
@@ -92,7 +92,7 @@ Web: https://issacbrizuela1.github.io/PUB-P-APP-SINCRONIZADOR/es/
 
 ## Descarga
 
-El primer release llegará pronto. Cada release en [Releases](https://github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR/releases) trae las dos partes:
+Descarga el [último release](https://github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR/releases/latest). Cada release en [Releases](https://github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR/releases) trae las dos partes:
 
 | Parte | Archivo |
 |---|---|

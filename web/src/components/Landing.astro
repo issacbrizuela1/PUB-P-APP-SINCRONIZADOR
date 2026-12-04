@@ -71,7 +71,12 @@ const vaultLines: [string, string][] = [['', '## Login'], ['', 'POST /auth/login
   <meta name="description" content={c.description}>
   <meta property="og:title" content={c.title}>
   <meta property="og:description" content={c.description}>
-  <meta property="og:image" content={new URL(`${base}logo.png`, Astro.site)}>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)}>
+  <meta property="og:image" content={new URL(`${base}og.png`, Astro.site)}>
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href={`${base}favicon.png`}>
   <link rel="alternate" hreflang="en" href={new URL(enUrl, Astro.site)}>
   <link rel="alternate" hreflang="es" href={new URL(esUrl, Astro.site)}>
@@ -119,7 +124,7 @@ const vaultLines: [string, string][] = [['', '## Login'], ['', 'POST /auth/login
         <p class="lede">{c.sub}</p>
       </div>
       <div class="ctas">
-        <a class="btn pri btn-lg" href={`${repo}/releases`}>
+        <a class="btn pri btn-lg" href={`${repo}/releases/latest`}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg>
           <span>{c.download}</span>
         </a>
@@ -242,7 +247,7 @@ const vaultLines: [string, string][] = [['', '## Login'], ['', 'POST /auth/login
         {c.dls.map(([t, d]) => (<div class="card"><h3>{t}</h3><p>{d}</p></div>))}
       </div>
       <p class="small muted">{c.requirements}</p>
-      <div class="ctas"><a class="btn pri btn-lg" href={`${repo}/releases`}>{c.toReleases}</a></div>
+      <div class="ctas"><a class="btn pri btn-lg" href={`${repo}/releases/latest`}>{c.toReleases}</a></div>
     </section>
 
     <section class="sec support" aria-labelledby="t-support">
