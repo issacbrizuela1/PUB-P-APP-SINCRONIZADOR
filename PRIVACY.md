@@ -6,7 +6,7 @@ Effective November 26, 2026. If translations differ, the Spanish version prevail
 
 ## 1. Who is responsible
 
-Issac Brizuela, the author of Sincronizador de Documentación ("Sincronizador"), is responsible for this notice. The only contact channel is the issues of the public repository `github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR` (see Support).
+José Issac Brizuela Girón, the author of Sincronizador de Documentación ("Sincronizador"), is responsible for this notice. The only contact channel is the issues of the public repository `github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR` (see Support).
 
 ## 2. Data we collect
 
@@ -58,7 +58,7 @@ Vigente desde el 26 de noviembre de 2026. En caso de discrepancia entre traducci
 
 ## 1. Responsable
 
-Issac Brizuela, autor de Sincronizador de Documentación («Sincronizador»), es responsable de este aviso. El único medio de contacto son los issues del repositorio público `github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR` (ver Soporte).
+José Issac Brizuela Girón, autor de Sincronizador de Documentación («Sincronizador»), es responsable de este aviso. El único medio de contacto son los issues del repositorio público `github.com/issacbrizuela1/PUB-P-APP-SINCRONIZADOR` (ver Soporte).
 
 ## 2. Datos que recabamos
 

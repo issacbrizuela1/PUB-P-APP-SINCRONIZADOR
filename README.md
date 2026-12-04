@@ -60,8 +60,10 @@ Sincronizador is free and made by one developer. If it saves you time, you can
 
 ## License
 
-[PolyForm Shield 1.0.0](LICENSE): free to use, modify and use at work. You may not offer it as a
-product that competes with Sincronizador.
+Licensed under [PolyForm Shield 1.0.0](LICENSE). Copyright 2026 José Issac Brizuela Girón.
+
+Free to use, modify and use at work. You may not offer it as a product that competes with
+Sincronizador.
 
 ---
 
@@ -125,5 +127,7 @@ Sincronizador es gratis y lo hace una sola persona. Si te ahorra tiempo, puedes
 
 ## Licencia
 
-[PolyForm Shield 1.0.0](LICENSE): uso gratis, también en el trabajo, y puedes modificarlo. No puedes
-ofrecerlo como un producto que compita con Sincronizador.
+Licenciado bajo [PolyForm Shield 1.0.0](LICENSE). Copyright 2026 José Issac Brizuela Girón.
+
+Uso gratis, también en el trabajo, y puedes modificarlo. No puedes ofrecerlo como un producto que
+compita con Sincronizador.
